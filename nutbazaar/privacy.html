@@ -24,7 +24,7 @@ hr { border: none; border-top: 1px solid #8883; margin: 2.5rem 0; }
 <p class="lang"><a href="#en">English ↓</a></p>
 
 <h1>Nut Bazaar — Gizlilik Politikası</h1>
-<p class="sub">Son güncelleme: 12 Ekim 2026 (sürüm 1.1.1)</p>
+<p class="sub">Son güncelleme: 12 Aralık 2026 (sürüm 2.0)</p>
 
 <p class="lead">Nut Bazaar kim olduğunuzu bilmez: hesap yoktur; adınız, e-postanız ve konumunuz hiç
 toplanmaz. Uygulama iki tür veri gönderir; hiçbiri adınızı, e-postanızı ya da Apple Hesabınızı taşımaz:
@@ -39,17 +39,24 @@ ve sizi uygulamalar ya da web siteleri arasında izlemez. Hesap oluşturmanız i
 <p>Oyunun zorluğunu ve ekonomisini gerçek oyunculara göre ayarlayabilmek için uygulama,
 <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> aracılığıyla anonim oyun sinyalleri gönderir:</p>
 <ul>
-<li>oyun içi olaylar ve sayılar: eğitimde gelinen adım, seviye atlama, oturum süresi, hizmet edilen ve
-kaçan müşteri sayısı, kazanılan ve harcanan altın/elmas, alınan geliştirmeler, teslim edilen siparişler,
-hatırlatmaların açık olup olmadığı, elmas mağazasının açılması (ne satın alındığı değil);</li>
+<li>oyun içi olaylar ve sayılar (sürüm 2.0): biten ya da yarıda bırakılan her pazar gününün, Günün Meydanı
+denemesinin ve Sonsuz Pazar'ın sonucu (gün, yıldız, altın, hizmet edilen ve kaçan müşteri, mükemmel vuruş), seviye
+atlama, oturum süresi, oynayarak kazanılan ve harcanan altın/elmas, elmasın neye harcandığı, alınan geliştirmeler,
+alınan günlük hediye, görev, Pazar Kartı ve başarım ödülleri, Çırak Sinan'ın toplanan kazancı, Kolay kırma'nın ve
+hatırlatmaların açık olup olmadığı, Mağaza sekmesinin açılması (ne satın alındığı değil);</li>
+<li>oyun içi olaylar ve sayılar (sürüm 1.1.1 ve öncesi): eğitimde gelinen adım, seviye atlama, oturum süresi, ne kadar
+uzak kalındığı ve çırağın o sırada kırdığı, hizmet edilen ve kaçan müşteri sayısı, kazanılan ve harcanan altın/elmas,
+elmasın neye harcandığı, alınan geliştirmeler, teslim edilen siparişler, kurulan tedarik sözleşmesi, etkinlik duyurusu,
+hedefleri ve ödülleri, alınan günlük hediye, görev ve başarım ödülleri, Kolay kırma'nın ve hatırlatmaların açık olup
+olmadığı, elmas mağazasının açılması (ne satın alındığı değil);</li>
 <li>teknik bilgiler: uygulama ve iOS sürümü, cihaz modeli, dil ve bölge ayarı;</li>
 <li>rastgele bir kurulum kimliği; cihazınızda tuzlanıp tek yönlü özetlenir (hash), özgün hâli cihazınızdan
 hiç çıkmaz. Yalnız "kaç farklı oyuncu" saymaya yarar.</li>
 </ul>
 <p>Bu veriler kimliğinize ya da Apple Hesabınıza bağlanmaz, reklam veya izleme için kullanılmaz,
 satılmaz ve kimseyle paylaşılmaz. Serbest metin (ör. yazdığınız bir şey) hiç gönderilmez.</p>
-<p><strong>Kapatmak için:</strong> Geliştir sekmesi → Ayarlar → "Anonim kullanım verisi".
-Kapalıyken hiçbir sinyal gönderilmez. Aynı anahtar aşağıdaki satın alma kaydını da kapatır.</p>
+<p><strong>Kapatmak için:</strong> oyunun üst çubuğundaki dişli (Ayarlar) → "Anonim kullanım verisi". Sürüm
+1.1.1 ve öncesinde: Geliştir sekmesi → Ayarlar. Kapalıyken hiçbir sinyal gönderilmez. Aynı anahtar aşağıdaki satın alma kaydını da kapatır.</p>
 
 <h2>Uygulama içi satın alma</h2>
 <p>Elmas paketleri ve Başlangıç Paketi App Store üzerinden satılır. Ödemeyi Apple, Apple Hesabınızla ve
@@ -77,7 +84,7 @@ sürdü).</li>
 kimlikler ve teknik bilgilerle). Satın alma kaydı oyun sinyallerinden ayrıdır: TelemetryDeck ne satın
 aldığınızı, RevenueCat oyunda ne yaptığınızı görmez. Bu veri reklam veya izleme için kullanılmaz ve
 satılmaz.</p>
-<p><strong>Kapatmak için:</strong> aynı anahtar — Geliştir sekmesi → Ayarlar → "Anonim kullanım verisi".
+<p><strong>Kapatmak için:</strong> aynı anahtar, Ayarlar'daki "Anonim kullanım verisi".
 Anahtar kapalıyken açılan uygulama RevenueCat'i hiç başlatmaz ve ona hiçbir şey gönderilmez. Anahtarı oyun
 açıkken kapatırsanız RevenueCat uygulama kapanana kadar çalışmayı sürdürür ve o sırada yaptığınız bir satın
 almayı yine bildirebilir; uygulamanın bir sonraki açılışından itibaren başlatılmaz. Kalıcı satın alma
@@ -96,22 +103,42 @@ yönetilir.</p>
 
 <h2>Hatırlatmalar</h2>
 <p>Hatırlatmaları açarsanız uygulama, bildirimleri cihazınızın kendisinde zamanlar (en çok iki yerel
-bildirim: çırak işini bitirince ve günlük hediye hazır olunca). Bunun için hiçbir sunucu ya da anlık
-bildirim (push) servisi kullanılmaz. Geliştir sekmesi → Ayarlar → "Hatırlatmalar" ile kapatabilirsiniz.</p>
+bildirim). Sürüm 2.0'da: Çırak Sinan'ın kasası dolunca, bir de ertesi gün günlük hediye ve Günün Meydanı için. Sürüm
+1.1.1 ve öncesinde: çırak işini bitirince ya da durunca, bir de ertesi gün günlük hediye için. Bunun için hiçbir
+sunucu ya da anlık bildirim (push) servisi kullanılmaz. Ayarlar'daki "Hatırlatmalar" anahtarıyla
+kapatabilirsiniz.</p>
 
 <h2>Ağ bağlantısı ve Game Center</h2>
 <p>Uygulamanın bize ya da bir üçüncü tarafa giden ağ bağlantıları yukarıdaki ikisidir: anonim kullanım
 verisi (TelemetryDeck) ve, sürüm 1.1.1'den itibaren, satın alma kaydı (RevenueCat); ikisi de HTTPS. Bunun dışındaki bağlantılar
-Apple'ın servislerinedir: satın alma için App Store, kayıt kopyası için iCloud, başarımlar ve sıralama tablosu için Game Center.
+Apple'ın servislerinedir: satın alma için App Store, kayıt kopyası için iCloud, başarımlar ve sıralama tabloları için Game Center.
 Uygulama çökme raporlama servisi içermez ve oyunun davranışı ağdan gelen bir ayarla değişmez.
 Oyunun kendisi uçak modunda tam çalışır; yalnız satın alma bağlantı ister.</p>
-<p>Cihazınızda Game Center'a girmişseniz, oyun başarım ilerlemenizi ve, sürüm 1.1.1'den itibaren,
-atölyedeki en uzun kombonuzu Apple'ın Game Center servisine bildirir. Bu bilgi Apple Hesabınıza bağlı
-olarak Apple tarafından, Apple'ın gizlilik politikasına göre işlenir. Başarım ilerlemenize ve kimliğinize
-biz erişmeyiz. Sıralama tablosu ise doğası gereği herkese açıktır: skorunuz tabloda Game Center takma
-adınızla görünür; onu diğer oyuncular da biz de görürüz. Takma adınızı ve profilinizi kimin göreceğini
-cihazın Game Center ayarlarından siz belirlersiniz. "Kolay kırma" açıkken yapılan kombolar gönderilmez.
-Game Center'a girmemişseniz hiçbir şey gönderilmez.</p>
+<p>Cihazınızda Game Center'a girmişseniz, oyun şunları Apple'ın Game Center servisine bildirir:</p>
+<ul>
+<li>başarım ilerlemeniz;</li>
+<li>en uzun kombonuz (sürüm 2.0'da bir koşuda art arda yapılan mükemmel vuruş; 1.1.1'de atölyedeki en uzun
+kombo);</li>
+<li>sürüm 2.0'dan itibaren, bitirdiğiniz her Günün Meydanı denemesinin sonucu: kazandığınız altının üç yıldız
+hedefine oranı, yüzde olarak. Bu tablo her gün 00.00'da (UTC) yeniden başlar.</li>
+</ul>
+<p>Bu bilgiler Apple Hesabınıza bağlı olarak Apple tarafından, Apple'ın gizlilik politikasına göre işlenir.
+Başarım ilerlemenize ve kimliğinize biz erişmeyiz. Sıralama tabloları ise doğası gereği herkese açıktır:
+skorunuz tabloda Game Center takma adınızla görünür; onu diğer oyuncular da biz de görürüz. Takma adınızı ve
+profilinizi kimin göreceğini cihazın Game Center ayarlarından siz belirlersiniz. "Kolay kırma" açıkken yapılan
+skorlar tablolara gönderilmez. Game Center'a girmemişseniz hiçbir şey gönderilmez; oyun açıkken sonradan
+girerseniz başarım ilerlemeniz ve o oturumdaki en iyi skorunuz o zaman gider.</p>
+
+<h2>Saklama ve silme</h2>
+<p>Kayıt dosyanız ve ayarlarınız sizin cihazınızda ve iCloud hesabınızdadır; yukarıda anlatıldığı gibi siz
+silersiniz. Bizde hesabınız olmadığı için silinecek bir hesap da yoktur.</p>
+<p>Anonim oyun sinyalleri TelemetryDeck'te, oyunu dengelemek için gerekli olduğu sürece durur. İçlerinde kim
+olduğunuzu gösteren bir şey bulunmadığından tek bir oyuncunun sinyallerini bulup ayıramayız; anahtarı
+kapattığınızda yenisi gönderilmez. Satın alma kaydı RevenueCat'te, satışları saymak için gerekli olduğu sürece
+durur. Silinmesini isterseniz önce "Anonim kullanım verisi" anahtarını kapatıp uygulamayı kapatın, sonra bize yazın;
+kaydı bulabilmemiz için satın aldığınız ürünü ve tarihini belirtin. Aynı gün aynı ürünü alan başkaları da varsa kaydı
+ayırabilmek için ek bilgi isteyebiliriz. Anahtar yeni kurulan uygulamada açık gelir: uygulamayı silip yeniden kurarsanız
+Başlangıç Paketi yeniden bildirilebilir.</p>
 
 <h2>Çocuklar</h2>
 <p>Uygulama her yaş için uygundur ve hiç kimseden, çocuklar dahil, ad, e-posta ya da iletişim bilgisi
@@ -133,7 +160,7 @@ yeni bir veri akışı eklenirse, bu sayfa o sürüm yayınlanmadan <em>önce</e
 <hr>
 
 <h1 id="en">Nut Bazaar — Privacy Policy</h1>
-<p class="sub">Last updated: 12 October 2026 (version 1.1.1)</p>
+<p class="sub">Last updated: 12 December 2026 (version 2.0)</p>
 
 <p class="lead">Nut Bazaar does not know who you are: there is no account, and your name, email and
 location are never collected. The app sends two kinds of data, neither of which carries your name, your
@@ -149,8 +176,15 @@ account, because there is no account.</p>
 <p>So that difficulty and the in-game economy can be tuned for real players, the app sends anonymous game
 signals through <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a>:</p>
 <ul>
-<li>in-game events and counts: tutorial step reached, level-ups, session length, customers served and
-lost, gold and gems earned and spent, upgrades bought, orders delivered, whether reminders are on, and
+<li>in-game events and counts (version 2.0): the result of each market day, Daily Challenge try and Endless
+Market run you finish or leave (day, stars, gold, customers served and lost, perfect hits), level-ups, session
+length, gold and gems earned by playing and spent, what gems were spent on, upgrades bought, daily gifts, quest,
+Market Card and achievement rewards claimed, Sinan the Apprentice's earnings collected, whether Easy cracking and
+reminders are on, and that the Store tab was opened (not what was bought);</li>
+<li>in-game events and counts (version 1.1.1 and earlier): tutorial step reached, level-ups, session length, how long
+you were away and what the apprentice cracked meanwhile, customers served and lost, gold and gems earned and spent,
+what gems were spent on, upgrades bought, orders delivered, the supply contract you set, the event's announcement,
+goals and rewards, daily gifts, quest and achievement rewards claimed, whether Easy cracking and reminders are on, and
 that the gem shop was opened (not what was bought);</li>
 <li>technical details: app and iOS version, device model, language and region setting;</li>
 <li>a random install identifier, salted and one-way hashed on your device; the original never leaves the
@@ -158,8 +192,8 @@ device. It is only used to count distinct players.</li>
 </ul>
 <p>This data is not linked to your identity or your Apple Account, is not used for advertising or
 tracking, is never sold and is not shared with anyone. No free text is ever sent.</p>
-<p><strong>To turn it off:</strong> Upgrades tab → Settings → "Anonymous usage data". While it is off, no
-signal is sent. The same switch turns off the record of purchases described below.</p>
+<p><strong>To turn it off:</strong> the gear in the game's top bar (Settings) → "Anonymous usage data". In
+version 1.1.1 and earlier: Upgrades tab → Settings. While it is off, no signal is sent. The same switch turns off the record of purchases described below.</p>
 
 <h2>In-app purchases</h2>
 <p>Gem packs and the Starter Pack are sold through the App Store. Apple processes the payment with your
@@ -186,7 +220,7 @@ long they took).</li>
 (with the identifiers and technical details above). The record of purchases is kept apart from the game
 signals: TelemetryDeck does not see what you buy, and RevenueCat does not see what you do in the game. This
 data is not used for advertising or tracking and is never sold.</p>
-<p><strong>To turn it off:</strong> the same switch — Upgrades tab → Settings → "Anonymous usage data".
+<p><strong>To turn it off:</strong> the same switch, "Anonymous usage data" in Settings.
 When the app is opened with the switch off, it does not start RevenueCat at all and nothing is sent to it.
 If you turn the switch off while the game is open, RevenueCat keeps running until the app is closed and can
 still report a purchase you make in that time; from the next time the app is opened it is not started. A
@@ -205,23 +239,43 @@ settings.</p>
 
 <h2>Reminders</h2>
 <p>If you turn reminders on, the app schedules them on your device itself (at most two local
-notifications: when the apprentice is done and when the daily gift is ready). No server and no push
-service is involved. Turn them off under Upgrades tab → Settings → "Reminders".</p>
+notifications). In version 2.0: when Sinan the Apprentice's till is full, and the next day for the daily gift and the
+Daily Challenge. In version 1.1.1 and earlier: when the apprentice has finished or stopped, and the next day for the
+daily gift. No server and no push service is involved. Turn them off with the "Reminders" switch in Settings.</p>
 
 <h2>Network and Game Center</h2>
 <p>The app's network traffic to us or to a third party is the two flows above: the anonymous usage data
 (TelemetryDeck) and, from version 1.1.1, the record of purchases (RevenueCat), both over HTTPS. Every other connection is to
 Apple's own services: the App Store for purchases, iCloud for the copy of your save, Game Center for
-achievements and the leaderboard. The app contains no crash-reporting service, and nothing fetched from the network changes how
+achievements and the leaderboards. The app contains no crash-reporting service, and nothing fetched from the network changes how
 the game behaves. The game itself works fully in airplane mode; only buying something needs a
 connection.</p>
-<p>If you are signed in to Game Center on your device, the game reports your achievement progress and,
-from version 1.1.1, your longest combo in the workshop to Apple's Game Center service. Apple processes
-them with your Apple Account under Apple's privacy policy. We have no access to your achievement
-progress or to your identity. A leaderboard is public by its nature: your score appears on it under your
-Game Center nickname, where other players and we can see it. You choose that nickname, and who can see
-your profile, in the device's Game Center settings. Combos made with "Easy cracking" switched on are not
-sent. If you are not signed in, nothing is sent.</p>
+<p>If you are signed in to Game Center on your device, the game reports these to Apple's Game Center
+service:</p>
+<ul>
+<li>your achievement progress;</li>
+<li>your longest combo (in version 2.0, perfect hits in a row within one run; in 1.1.1, the longest combo in the
+workshop);</li>
+<li>from version 2.0, the result of each Daily Challenge try you finish: the gold you earned as a percentage of
+the three-star goal. This leaderboard starts over every day at 00:00 UTC.</li>
+</ul>
+<p>Apple processes them with your Apple Account under Apple's privacy policy. We have no access to your
+achievement progress or to your identity. Leaderboards are public by their nature: your score appears on them
+under your Game Center nickname, where other players and we can see it. You choose that nickname, and who can see
+your profile, in the device's Game Center settings. Scores made with "Easy cracking" switched on are not sent to
+the leaderboards. If you are not signed in, nothing is sent; if you sign in later while the game is open, your
+achievement progress and the best score of that session go then.</p>
+
+<h2>Keeping and deleting data</h2>
+<p>Your saved game and settings are on your own device and in your own iCloud account; you delete them as
+described above. There is no account with us, so there is no account to delete.</p>
+<p>Anonymous game signals stay with TelemetryDeck for as long as they are needed to balance the game. Nothing in
+them shows who you are, so we cannot find and separate one player's signals; once you turn the switch off, no new
+ones are sent. The record of purchases stays with RevenueCat for as long as it is needed to count sales. To have
+yours deleted, first turn off "Anonymous usage data" and close the app, then write to us with the product you bought
+and the date, so that we can find the record. If others bought the same product that day, we may ask for more details
+to tell the records apart. The switch is on in a newly installed app: if you delete the app and install it again, the
+Starter Pack may be reported again.</p>
 
 <h2>Children</h2>
 <p>The app is suitable for all ages and asks no one, children included, for a name, an email or any
