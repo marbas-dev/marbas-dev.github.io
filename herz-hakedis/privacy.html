@@ -43,9 +43,13 @@
 
 <!-- Source of truth for https://paxcreator.com/apps/herz-hakedis/privacy.html (served from marbas-dev.github.io/herz-hakedis/,
      the copy in that repository is what is published; publishing is the owner's push).
+     2.0.1 text, written from the code on 2026-12-14 and approved by the owner the same day (effective 14 December 2026;
+     publishing is the owner's push and an official statement): the permission the app asks before the first AI check
+     (AIConsent, AIConsentView, Settings), what is kept next to a check (CommentaryModel.Saved), .xlsm, and fields
+     SummaryInput.build sends that the list left out. "8 weeks" holds without any further use since the Worker deletes by
+     itself (worker/src/quota.ts, live 2026-12-14).
      2.0 text, written from the code (ios/Sources, core/HakedisCore, worker/src) on 2026-11-25. The owner approved it as
-     drafted on 2026-11-26 (legal basis and transfer wording kept; effective date 26 November 2026); publishing is the
-     owner's push and an official statement. Facts it rests on:
+     drafted on 2026-11-26 (legal basis and transfer wording kept; effective date 26 November 2026). Facts it rests on:
      SummaryInput.build (what is sent; descriptions ≤ 110 chars; up to 12 largest and 6 over-contract items),
      TextSafety (places, authorities, file-name words, phone / national ID / IBAN removed), ReportLibrary
      (backup-excluded, complete file protection), worker/src/quota.ts (HMAC key, one row per ISO week, KEEP_WEEKS = 8),
@@ -53,10 +57,10 @@
 
 <section id="tr" lang="tr">
 <h1>Herz: Hakediş — Gizlilik Politikası</h1>
-<p class="meta">Yürürlük tarihi: 26 Kasım 2026 · Sürüm 2.0</p>
+<p class="meta">Yürürlük tarihi: 14 Aralık 2026 · Sürüm 2.0.1</p>
 <p class="lang-note">Bu sayfa iki dildedir. Önce Türkçe, ardından İngilizce metin yer alır. <a href="#en">Jump to the English version ↓</a></p>
 
-<p>Herz: Hakediş (“Uygulama”), açtığınız inşaat hakediş Excel dosyalarını (.xlsx) iPhone'unuzda okuyan, hesaplarını
+<p>Herz: Hakediş (“Uygulama”), açtığınız inşaat hakediş Excel dosyalarını (.xlsx ve .xlsm) iPhone'unuzda okuyan, hesaplarını
 kontrol eden ve sonucu özetleyen tek kullanıcılı bir belge aracıdır. 2.0 sürümünden itibaren hesap, giriş ve sunucuda
 dosya saklama yoktur. Bu metin 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) ve AB Genel Veri Koruma Tüzüğü
 (“GDPR”) kapsamında verilerin nasıl işlendiğini açıklar.</p>
@@ -69,21 +73,30 @@ dosya saklama yoktur. Bu metin 6698 sayılı Kişisel Verilerin Korunması Kanun
 <li><strong>Açtığınız hakediş dosyaları.</strong> Uygulama dosyanın bir kopyasını yalnız iPhone'unuzda, kendi alanında
 saklar. Bu kopya iCloud ve bilgisayar yedeklerine dahil edilmez ve cihaz kilitliyken okunamayacak şekilde korunur.
 Okuma, kontroller ve özet tamamen cihazda yapılır; dosya hiçbir sunucuya yüklenmez.</li>
-<li><strong>Yapay zekâ kontrolleri ve yorumları.</strong> Aldığınız bir kontrol ve yorum, ilgili dosyanın yanında yine yalnız cihazınızda saklanır.</li>
+<li><strong>Yapay zekâ kontrolleri ve yorumları.</strong> Aldığınız bir kontrol ve yorum, yazılması için gönderilen
+özetle (madde 3) birlikte, ilgili dosyanın yanında yine yalnız cihazınızda saklanır.</li>
+<li><strong>Yapay zekâ izniniz.</strong> İlk kontrolden önce verdiğiniz izin (madde 3) uygulamanın ayarlarında tutulur ve
+bize gönderilmez; iPhone yedeğinizde yer alabilir. İzni geri aldığınızda ya da uygulamayı sildiğinizde bu kayıt silinir.</li>
 <li><strong>Silme.</strong> Bir dosyayı listede kaydırarak, hepsini Ayarlar → Bütün Dosyaları Sil ile silebilirsiniz;
 uygulamayı silmek de bütün kopyaları siler. Bu verilere bizim erişimimiz yoktur.</li>
 </ul>
 
 <h2>3. Yapay zekâ kontrolü ve yorumu (isteğe bağlı, Herz Pro)</h2>
-<p>Yalnız Herz Pro aboneyseniz ve bir hakediş için <strong>Yapay Zekâyla Kontrol Et</strong>'e dokunursanız uygulama Herz sunucusuna
-şunları gönderir:</p>
+<p><strong>İzin:</strong> İlk kontrolden önce uygulama bir izin ekranı gösterir. Bu ekran verinin Herz sunucusuna ve onun
+üzerinden Anthropic'in Claude modeline gittiğini, neyin gönderilip neyin gönderilmediğini yazar. <strong>İzin Ver ve Kontrol
+Et</strong>'e dokunmadıkça hiçbir şey gönderilmez. İzni Ayarlar → Yapay Zekâ İznini Geri Al ile istediğiniz an geri
+alabilirsiniz; bir sonraki kontrolden önce yeniden sorulur. Geri almak, daha önce yapılmış kontrolleri etkilemez.</p>
+<p>Yalnız Herz Pro aboneyseniz, bu izni verdiyseniz ve bir hakediş için <strong>Yapay Zekâyla Kontrol Et</strong>'e dokunursanız
+uygulama Herz sunucusuna şunları gönderir:</p>
 <ul>
-<li>hakedişin parasal özeti: hakediş numarası, bu dönem ve kümülatif tutarlar, KDV, kesintiler ve oranları, ödenecek
+<li>hakedişin parasal özeti: hakediş numarası, para birimi, bu dönem ve kümülatif tutarlar, fiyat farkı, KDV, kesintiler ve oranları, ödenecek
 tutar, önceki hakedişlerin tutarları;</li>
-<li>kontrol sonuçları: kaç kontrol yapıldığı, tutmayanların tutarları ve poz tablolarıyla özet sayfasının mutabakatı;</li>
+<li>kontrol sonuçları: kaç poz okunduğu ve kaç kontrol yapıldığı, tutmayanların tutarları ve poz tablolarıyla özet sayfasının mutabakatı;</li>
 <li>en büyük kalemlerin ve sözleşme miktarını aşan kalemlerin açıklaması, birimi, miktarları ve bedeli. Açıklamalar gönderilmeden
 önce cihazda temizlenir: yer ve idare adları, dosya adındaki kelimeler ve telefon, T.C. kimlik ve IBAN numaraları
-çıkarılır; açıklama en çok 110 karakterle sınırlanır.</li>
+çıkarılır; açıklama en çok 110 karakterle sınırlanır;</li>
+<li>cevabın yazılacağı dil ve, yalnız Herz sunucusuna, aboneliğinizin App Store kaydı (Apple'ın imzaladığı abonelik
+işlemi).</li>
 </ul>
 <p><strong>Gönderilmeyenler:</strong> dosyanın kendisi, proje künyesi (idare, yüklenici, imzacılar), poz numaraları ve
 dosya adı.</p>
@@ -91,8 +104,8 @@ dosya adı.</p>
 hakedişi incelemesi ve yorumu yazması için Anthropic'in Claude hizmetine gönderir ve gelen metni uygulamaya döndürür. Sunucu bu veriyi ve
 metni saklamaz. Kontroldeki ve yorumdaki her tutarı uygulama dosyanızdan doldurur; ikisi de cihazda hesaplanan kontrollerin altında ayrı
 ve “Yapay zekâ kontrolü ve yorumu” başlığıyla gösterilir.</p>
-<p><strong>Hukuki sebep:</strong> abonelik sözleşmesinin ifası (KVKK m.5/2-c) ve her istekte, ne gönderileceği düğmenin
-hemen üstünde yazılıyken dokunmanızla verdiğiniz açık rıza (KVKK m.5/1).</p>
+<p><strong>Hukuki sebep:</strong> abonelik sözleşmesinin ifası (KVKK m.5/2-c) ve izin ekranında verdiğiniz, istediğiniz an geri
+alabileceğiniz açık rıza (KVKK m.5/1). Ne gönderileceği, her kontrolde düğmenin hemen üstünde de yazar.</p>
 
 <h2>4. Sunucuda tutulanlar</h2>
 <table>
@@ -121,6 +134,7 @@ kullanılmaz.</p>
 <h2>6. Haklarınız</h2>
 <p>KVKK m.11 ve GDPR uyarınca verilerinizin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini ya da
 silinmesini isteme ve işlemeye itiraz etme haklarına sahipsiniz. Cihazınızdaki veriler sizin denetiminizdedir (madde 2).
+Yapay zekâ kontrolü için verdiğiniz izni Ayarlar'dan geri alabilirsiniz (madde 3).
 Sunucudaki tek kayıt haftalık sayaçtır; kimliğinizle eşleştirilemediği için silinmesini isterseniz abonelik işlem
 bilginizi paylaşmanız gerekir, aksi hâlde 8 hafta sonunda kendiliğinden silinir. Talepleriniz için:
 <a href="mailto:aytacmetu@gmail.com">aytacmetu@gmail.com</a>.</p>
@@ -146,11 +160,11 @@ adreste yayınlanır.</p>
 
 <section id="en" lang="en">
 <h1>Herz: Hakediş — Privacy Policy</h1>
-<p class="meta">Effective date: 26 November 2026 · Version 2.0</p>
+<p class="meta">Effective date: 14 December 2026 · Version 2.0.1</p>
 <p class="lang-note">This page is bilingual: Turkish first, above; English below. <a href="#tr">Türkçe sürüme dön ↑</a></p>
 
 <p>Herz: Hakediş (the “App”) is a single-user document tool that reads the construction progress-payment (hakediş) Excel
-workbooks (.xlsx) you open on your iPhone, checks their arithmetic and summarizes them. Since version 2.0 there is no
+workbooks (.xlsx and .xlsm) you open on your iPhone, checks their arithmetic and summarizes them. Since version 2.0 there is no
 account, no sign-in and no file storage on a server. This policy explains how data is handled under Turkey's Personal
 Data Protection Law (“KVKK”) and the EU General Data Protection Regulation (“GDPR”).</p>
 
@@ -162,22 +176,32 @@ Data Protection Law (“KVKK”) and the EU General Data Protection Regulation (
 <li><strong>The workbooks you open.</strong> The App keeps a copy only on your iPhone, in its own storage. The copy is
 excluded from iCloud and computer backups and is protected so that it cannot be read while the device is locked.
 Reading, checks and the summary happen entirely on the device; the file is never uploaded.</li>
-<li><strong>AI checks and commentaries.</strong> An AI check and commentary you receive is kept next to its workbook, also only on your device.</li>
+<li><strong>AI checks and commentaries.</strong> An AI check and commentary you receive is kept next to its workbook, with
+the summary that was sent for it (section 3), also only on your device.</li>
+<li><strong>Your AI permission.</strong> The permission you give before the first check (section 3) is kept in the App's
+settings and is not sent to us; it can be part of your iPhone's backup. The record is deleted when you take the permission
+back or delete the App.</li>
 <li><strong>Deletion.</strong> Swipe a workbook in the list, or use Settings → Delete All Workbooks; deleting the App also
 deletes every copy. We have no access to this data.</li>
 </ul>
 
 <h2>3. AI check and commentary (optional, Herz Pro)</h2>
-<p>Only if you subscribe to Herz Pro and tap <strong>Check with AI</strong> for a progress payment does the App send the Herz
-server:</p>
+<p><strong>Permission:</strong> Before the first check the App shows a permission screen. It says that the data goes to the Herz
+server and, through it, to Anthropic's Claude, what is sent and what is not. Nothing is sent unless you tap <strong>Allow and
+Check</strong>. You can take the permission back at any time under Settings → Take Back the AI Permission; the App then asks
+again before the next check. Taking it back does not affect checks already made.</p>
+<p>Only if you subscribe to Herz Pro, have given this permission and tap <strong>Check with AI</strong> for a progress payment does
+the App send the Herz server:</p>
 <ul>
-<li>the progress payment's financial summary: its number, this period's and the cumulative amounts, VAT, the deductions and their
+<li>the progress payment's financial summary: its number, currency, this period's and the cumulative amounts, the price adjustment, VAT, the deductions and their
 rates, the amount payable, and the previous progress payments' amounts;</li>
-<li>the check results: how many checks ran, the amounts of those that do not hold, and the reconciliation of the line
+<li>the check results: how many line items were read and how many checks ran, the amounts of those that do not hold, and the reconciliation of the line
 items with the summary sheet;</li>
 <li>the description, unit, quantities and amount of the largest items and of the items above their contract quantity.
 Descriptions are cleaned on the device first: place and authority names, words from the file name, and phone, Turkish
-national ID and IBAN numbers are removed, and each description is limited to 110 characters.</li>
+national ID and IBAN numbers are removed, and each description is limited to 110 characters;</li>
+<li>the language to answer in and, to the Herz server only, the App Store's record of your subscription (the transaction signed
+by Apple).</li>
 </ul>
 <p><strong>Not sent:</strong> the file itself, the project details (administration, contractor, signatories), item numbers
 and the file name.</p>
@@ -186,7 +210,8 @@ subscription, sends the data to Anthropic's Claude service to review the progres
 server does not store the data or the text. The App fills in every amount in the AI check and the commentary from your file; both
 are shown below the checks computed on the device, apart from them and titled “AI check and commentary”.</p>
 <p><strong>Legal basis:</strong> performance of the subscription contract (GDPR Art. 6(1)(b); KVKK Art. 5(2)(c)) and your
-explicit consent, given each time by the tap while what is sent is written just above the button (KVKK Art. 5(1)).</p>
+explicit consent, given on the permission screen and open to withdrawal at any time (KVKK Art. 5(1)). What is sent is also
+written just above the button for every check.</p>
 
 <h2>4. What the server keeps</h2>
 <table>
@@ -214,7 +239,8 @@ identifier (IDFA).</p>
 
 <h2>6. Your rights</h2>
 <p>Under KVKK Art. 11 and the GDPR you may ask whether your data is processed, request information, correction or
-deletion, and object to processing. The data on your device is under your control (section 2). The only record on the
+deletion, and object to processing. The data on your device is under your control (section 2). You can take
+back the permission for the AI check in Settings (section 3). The only record on the
 server is the weekly counter; since it cannot be matched to you, deleting it on request needs your subscription's
 transaction details — otherwise it deletes itself after 8 weeks. Requests:
 <a href="mailto:aytacmetu@gmail.com">aytacmetu@gmail.com</a>.</p>
